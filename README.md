@@ -1,7 +1,7 @@
 🇭🇹
 <p align="center"><font color="green">
 
-Updated Thursday the e4d 3rd of December 2026
+Updated Thursday the 3rd of December 2026
 
 Open to Linux, Networking and Cybersecurity roles.
 
