@@ -1,7 +1,7 @@
 🇭🇹
 <p align="center"><font color="green">
 
-Updated Tuesday the 27th of October 2026
+Updated Thursday the e4d 3rd of December 2026
 
 Open to Linux, Networking and Cybersecurity roles.
 
@@ -67,5 +67,8 @@ https://www.youtube.com/playlist?list=PLau8hF6Nab7sFdFPMu042N0ORjkTpGkpQ <br>
 
 If you want to have a video chat with me, pick a time. <br>
 https://calendly.com/bit_budha/30min?back=1&month=2026-10 <br>
+
+Also, here is a list of links I was using when I was doing my SOC Analyst training with Cyber Now Labs <br>
+https://start.me/p/Ow7EeG/bit-budha-s-biome <br>
 
 My goal is to live in the Linux (CLI) command line interface, programming, and hacking.
